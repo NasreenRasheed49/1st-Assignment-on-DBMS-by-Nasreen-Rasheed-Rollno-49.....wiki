@@ -6,10 +6,10 @@ Experiment Data: is data that generated within the context of a specific investi
 2:what is data base?
 Answer: Data-Base: A data-base is an organized collection of data.It is the collection of schemes,table,queries,reports,views and other objects. The data is typically organized to models aspect of reality in way the supports process requiring information such as modeling the availability of rooms in hotel in a way that supports finding a hotel with the vacancies.
 3:what is data base management system?
-Answer: DBMS: is the collection of raw of programs that enables you to store ,modify and extract information from Data-base.
+Answer: DBMS: is the collection of raw of programs that enables you to store ,modify and extract information from Data-base.database management system is a computer software application tat interacts with the user other application and data-base itself to capture and analyze data
 4:Name any type of DBMS?
 Answer: Name: 1:Graph Data-base
-2:Navigation Data-base****
+2:Navigation Data-base
 3:Hierarchical Data-base.
 4:Network Data-base.
 5:Relational Data-base.
