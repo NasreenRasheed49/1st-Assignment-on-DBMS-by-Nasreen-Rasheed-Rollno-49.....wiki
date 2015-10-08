@@ -9,7 +9,7 @@ Answer: Data-Base: A data-base is an organized collection of data.It is the coll
 Answer: DBMS: is the collection of raw of programs that enables you to store ,modify and extract information from Data-base.
 4:Name any type of DBMS?
 Answer: Name: 1:Graph Data-base
-2:Navigation Data-base
+2:Navigation Data-base****
 3:Hierarchical Data-base.
 4:Network Data-base.
 5:Relational Data-base.
